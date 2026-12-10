@@ -21,7 +21,5 @@ public class encap {
         acc.deposit(2340);
         System.out.println("Balance: " + acc.getBalance());
     }
-
-
-
+    
 }
