@@ -6,7 +6,8 @@ public class ExceptionDemo {
     public static void main(String[] args) {
 
         demoTryCatchFinally();
-        demoMultiCatch();        
+        demoMultiCatch();     
+        demoTryWithResources();
 
     }
 
@@ -69,11 +70,5 @@ public class ExceptionDemo {
         }
         System.out.println();
     }
-
-
-
-
-
-
 
 }
